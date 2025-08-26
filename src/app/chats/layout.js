@@ -39,7 +39,7 @@ export default function Layout({ children }) {
     if (userId) getMyProfil(userId);
     getUsers();
     getSearchHistories();
-  }, [userId]);
+  }, [get, getMyProfil, getUsers, getSearchHistories, userId]);
 
   const allUsers = useMemo(() => users?.data ?? [], [users]);
 

@@ -12,6 +12,7 @@ import image71 from "../../../assets/img/pages/auth/registration/image 71.png";
 import image72 from "../../../assets/img/pages/auth/registration/image 72.png";
 import image73 from "../../../assets/img/pages/auth/registration/image 73.png";
 import toast, { Toaster } from "react-hot-toast";
+import Link from "next/link";
 
 export default function Registration() {
   const {
@@ -53,7 +54,9 @@ export default function Registration() {
       <Toaster />
       <div className="hidden md:block">
         <Image src={image71} alt="phone" />
-        <p className="text-[#64748B] text-center mt-[20px]">Установите приложение</p>
+        <p className="text-[#64748B] text-center mt-[20px]">
+          Установите приложение
+        </p>
         <div className="flex items-center justify-center gap-[10px] mt-[20px]">
           <Image src={image72} alt="Google Play" />
           <Image src={image73} alt="Microsoft" />
@@ -134,30 +137,35 @@ export default function Registration() {
               </span>
             </div>
             {errors.confirmPassword && (
-              <p className="text-red-500 text-xs">{errors.confirmPassword.message}</p>
+              <p className="text-red-500 text-xs">
+                {errors.confirmPassword.message}
+              </p>
             )}
 
             <p className="text-xs text-center text-gray-500">
               By signing up, you agree to our{" "}
-              <a href="#" className="font-semibold">
+              <Link href="#" className="font-semibold">
                 Terms
-              </a>
+              </Link>
               ,{" "}
-              <a href="#" className="font-semibold">
+              <Link href="#" className="font-semibold">
                 Privacy Policy
-              </a>{" "}
+              </Link>{" "}
               and{" "}
-              <a href="#" className="font-semibold">
+              <Link href="#" className="font-semibold">
                 Cookies Policy
-              </a>
+              </Link>
               .
             </p>
 
             <button
               type="submit"
               disabled={isLoading}
-              className={`w-full text-white font-semibold py-2 rounded-md transition ${isLoading ? "bg-gray-400 cursor-not-allowed" : "bg-blue-500 hover:bg-blue-600"
-                }`}
+              className={`w-full text-white font-semibold py-2 rounded-md transition ${
+                isLoading
+                  ? "bg-gray-400 cursor-not-allowed"
+                  : "bg-blue-500 hover:bg-blue-600"
+              }`}
             >
               {isLoading ? "sign up..." : "Sign up"}
             </button>
@@ -166,9 +174,9 @@ export default function Registration() {
           <div className="mt-6 border-t pt-4 text-center">
             <p className="text-sm">
               Have an account?{" "}
-              <a href="/login" className="text-blue-500 font-semibold">
+              <Link href="/login" className="text-blue-500 font-semibold">
                 Log in
-              </a>
+              </Link>
             </p>
           </div>
         </div>

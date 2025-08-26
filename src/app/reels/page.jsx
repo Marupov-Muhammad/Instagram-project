@@ -17,6 +17,7 @@ import {
   X,
   Bookmark,
 } from "lucide-react";
+import Image from "next/image";
 import { useRealsStore } from "../../store/pages/reels/store";
 import Skeleton from "@mui/material/Skeleton";
 import Stack from "@mui/material/Stack";
